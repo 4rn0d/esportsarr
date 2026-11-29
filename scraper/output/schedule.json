@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-11-28T21:08:57.917504+00:00",
+  "generated_at": "2026-11-29T02:01:02.809300+00:00",
   "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-29T23:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "BILIBILI GAMING vs TOP ESPORTS \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095069"
-    },
     {
       "league": "Worlds",
       "game": "lol",
