@@ -1,30 +1,6 @@
 {
-  "generated_at": "2026-11-30T09:24:03.338324+00:00",
+  "generated_at": "2026-11-30T22:46:27.186316+00:00",
   "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-31T17:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "Karmine Corp vs Movistar KOI \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095085"
-    },
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-31T20:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "LYON vs LOS \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095089"
-    },
     {
       "league": "Worlds",
       "game": "lol",
@@ -124,18 +100,6 @@
     {
       "league": "Game Changers Championship",
       "game": "valorant",
-      "start": "2026-10-31T18:00:00+00:00",
-      "state": "completed",
-      "title": "Game Changers Championship",
-      "stream_platform": "twitch",
-      "stream_channel": "VALORANT",
-      "description": "Shopify Rebellion Gold vs VISA KR\u00dc Blaze \u00b7 Knockouts \u00b7 Bo5",
-      "best_of": 5,
-      "match_id": "117200188349540168"
-    },
-    {
-      "league": "Game Changers Championship",
-      "game": "valorant",
       "start": "2026-11-01T18:00:00+00:00",
       "state": "completed",
       "title": "Game Changers Championship",
@@ -147,12 +111,7 @@
     }
   ],
   "supplemental": {
-    "plat_chat_schedule": {
-      "video_id": "G385ph7IpDs",
-      "topic": "PLAYOFFS? In November?!?! \u2014 Plat Chat VALORANT",
-      "episode": 288,
-      "real_start": "2026-11-30T16:00:00+00:00"
-    },
+    "plat_chat_schedule": null,
     "replay_candidates": {
       "lol": [
         {
