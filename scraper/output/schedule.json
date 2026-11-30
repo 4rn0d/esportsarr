@@ -1,30 +1,6 @@
 {
-  "generated_at": "2026-11-29T18:47:37.616092+00:00",
+  "generated_at": "2026-11-30T00:57:35.028587+00:00",
   "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-30T20:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "LOS vs Team Liquid Alienware \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095077"
-    },
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-30T23:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "G2 Esports vs Hanwha Life Esports \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095081"
-    },
     {
       "league": "Worlds",
       "game": "lol",
@@ -144,18 +120,6 @@
       "description": "Gen.G Esports vs BILIBILI GAMING \u00b7 Finals \u00b7 Bo5",
       "best_of": 5,
       "match_id": "115660540726095133"
-    },
-    {
-      "league": "Game Changers Championship",
-      "game": "valorant",
-      "start": "2026-10-30T21:00:00+00:00",
-      "state": "completed",
-      "title": "Game Changers Championship",
-      "stream_platform": "twitch",
-      "stream_channel": "VALORANT",
-      "description": "Made In Brazil vs VISA KR\u00dc Blaze \u00b7 Knockouts \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "117200188349540164"
     },
     {
       "league": "Game Changers Championship",
