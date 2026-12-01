@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-11-30T22:46:27.186316+00:00",
+  "generated_at": "2026-12-01T11:21:00.393687+00:00",
   "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-10-31T23:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "BILIBILI GAMING vs Hanwha Life Esports \u00b7 Swiss \u00b7 Bo3",
-      "best_of": 3,
-      "match_id": "115660540726095093"
-    },
     {
       "league": "Worlds",
       "game": "lol",
