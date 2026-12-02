@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:21:00.393687+00:00",
+  "generated_at": "2026-12-02T09:13:11.737842+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -84,18 +84,6 @@
       "description": "Gen.G Esports vs BILIBILI GAMING \u00b7 Finals \u00b7 Bo5",
       "best_of": 5,
       "match_id": "115660540726095133"
-    },
-    {
-      "league": "Game Changers Championship",
-      "game": "valorant",
-      "start": "2026-11-01T18:00:00+00:00",
-      "state": "completed",
-      "title": "Game Changers Championship",
-      "stream_platform": "twitch",
-      "stream_channel": "VALORANT",
-      "description": "Gentle Mates vs VISA KR\u00dc Blaze \u00b7 Finals \u00b7 Bo5",
-      "best_of": 5,
-      "match_id": "117200188349540174"
     }
   ],
   "supplemental": {
@@ -275,6 +263,16 @@
       ],
       "valorant": [
         {
+          "id": "apccEYI0L6M",
+          "title": "ENVY vs WC - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Group Stage",
+          "duration_seconds": 8286
+        },
+        {
+          "id": "w9pQFVaQMPo",
+          "title": "C9 vs QoR - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
+          "duration_seconds": 5574
+        },
+        {
           "id": "8Sg3nxfaLbs",
           "title": "FAKE vs FLY - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Group Stage",
           "duration_seconds": 5722
@@ -353,11 +351,6 @@
           "id": "wKj6GWnzxbo",
           "title": "NRG vs LOUD - VCT Americas Stage 2 Finals: Sao Paulo - Lower Finals",
           "duration_seconds": 12991
-        },
-        {
-          "id": "QLfrH-jv3Wg",
-          "title": "Team Daiki vs Team Mel - VCT Americas Override Showmatch",
-          "duration_seconds": 4617
         },
         {
           "id": "3vQuOg1QU5c",
