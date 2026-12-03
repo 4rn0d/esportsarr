@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:11.737842+00:00",
+  "generated_at": "2026-12-03T11:33:35.471924+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -263,8 +263,18 @@
       ],
       "valorant": [
         {
+          "id": "vpJ1kJuukqw",
+          "title": "ENVY vs FAKE - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
+          "duration_seconds": 4085
+        },
+        {
+          "id": "3fNnZ-pfW5M",
+          "title": "C9 vs YFP - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
+          "duration_seconds": 7882
+        },
+        {
           "id": "apccEYI0L6M",
-          "title": "ENVY vs WC - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Group Stage",
+          "title": "ENVY vs WC - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
           "duration_seconds": 8286
         },
         {
@@ -346,11 +356,6 @@
           "id": "6fNuxyJtfq0",
           "title": "100T vs LOUD - VCT Americas Stage 2 Finals: Sao Paulo - Grand Finals",
           "duration_seconds": 15574
-        },
-        {
-          "id": "wKj6GWnzxbo",
-          "title": "NRG vs LOUD - VCT Americas Stage 2 Finals: Sao Paulo - Lower Finals",
-          "duration_seconds": 12991
         },
         {
           "id": "3vQuOg1QU5c",
