@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:19:54.573413+00:00",
+  "generated_at": "2026-12-05T13:34:00.852661+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -239,6 +239,11 @@
       ],
       "valorant": [
         {
+          "id": "DSJx6RpakaE",
+          "title": "SRB vs OAF - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
+          "duration_seconds": 6283
+        },
+        {
           "id": "qJsOMSJJrvY",
           "title": "ENVY vs YFP - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
           "duration_seconds": 12172
@@ -332,11 +337,6 @@
           "id": "_wWnQ7KG8no",
           "title": "FLY vs SPID -\u00a0Verizon Game Changers NA Stage 2 Main Event - Day 5",
           "duration_seconds": 6967
-        },
-        {
-          "id": "OY4ti6R_Lgs",
-          "title": "SPID vs HER -\u00a0Verizon Game Changers NA Stage 2 Main Event - Day 4",
-          "duration_seconds": 6722
         },
         {
           "id": "3vQuOg1QU5c",
