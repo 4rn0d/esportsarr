@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:34:34.555833+00:00",
+  "generated_at": "2026-12-06T10:52:01.367825+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -227,6 +227,11 @@
       ],
       "valorant": [
         {
+          "id": "37CyhnXGigw",
+          "title": "NV vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Lower Bracket Final",
+          "duration_seconds": 13495
+        },
+        {
           "id": "DSJx6RpakaE",
           "title": "SRB vs OAF - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Playoffs",
           "duration_seconds": 6283
@@ -320,11 +325,6 @@
           "id": "0p5IMJh-3vE",
           "title": "SRG vs FLY -\u00a0 Verizon Game Changers NA Stage 2 Grand Finals",
           "duration_seconds": 14178
-        },
-        {
-          "id": "_wWnQ7KG8no",
-          "title": "FLY vs SPID -\u00a0Verizon Game Changers NA Stage 2 Main Event - Day 5",
-          "duration_seconds": 6967
         },
         {
           "id": "3vQuOg1QU5c",
