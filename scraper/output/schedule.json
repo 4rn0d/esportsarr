@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:54:41.393184+00:00",
+  "generated_at": "2026-12-07T09:13:32.443243+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -215,6 +215,11 @@
       ],
       "valorant": [
         {
+          "id": "ef8udN1XArQ",
+          "title": "YFP vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Grand Final",
+          "duration_seconds": 12395
+        },
+        {
           "id": "37CyhnXGigw",
           "title": "NV vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Lower Bracket Final",
           "duration_seconds": 13495
@@ -308,11 +313,6 @@
           "id": "GyuVIo7FevM",
           "title": "AKV vs FLY -\u00a0 Verizon Game Changers Americas Last Chance Qualifier - Day 01",
           "duration_seconds": 7680
-        },
-        {
-          "id": "0p5IMJh-3vE",
-          "title": "SRG vs FLY -\u00a0 Verizon Game Changers NA Stage 2 Grand Finals",
-          "duration_seconds": 14178
         },
         {
           "id": "3vQuOg1QU5c",
