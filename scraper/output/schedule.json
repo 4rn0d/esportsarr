@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-08T19:59:30.733903+00:00",
+  "generated_at": "2026-12-09T04:35:18.507335+00:00",
   "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-11-08T22:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "BILIBILI GAMING vs T1 \u00b7 Semifinals \u00b7 Bo5",
-      "best_of": 5,
-      "match_id": "115660540726095121"
-    },
     {
       "league": "Worlds",
       "game": "lol",
