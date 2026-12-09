@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:35:18.507335+00:00",
+  "generated_at": "2026-12-09T18:24:18.761570+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -15,7 +15,12 @@
     }
   ],
   "supplemental": {
-    "plat_chat_schedule": null,
+    "plat_chat_schedule": {
+      "video_id": "JqlQwJLuPmM",
+      "topic": "LIVE IN LA! Red Bull Home Ground 2026 \u2014 Plat Chat VALORANT",
+      "episode": 289,
+      "real_start": "2026-12-10T02:30:00+00:00"
+    },
     "replay_candidates": {
       "lol": [
         {
