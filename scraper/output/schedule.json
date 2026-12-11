@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:51:16.833132+00:00",
+  "generated_at": "2026-12-11T15:56:45.736557+00:00",
   "matches": [
     {
       "league": "Worlds",
@@ -15,7 +15,12 @@
     }
   ],
   "supplemental": {
-    "plat_chat_schedule": null,
+    "plat_chat_schedule": {
+      "video_id": "zpQNgHdpdk0",
+      "topic": "Plat Chat Co Stream! Red Bull Home Ground 2026 -- DAY 2",
+      "episode": null,
+      "real_start": "2026-12-11T18:00:00+00:00"
+    },
     "replay_candidates": {
       "lol": [
         {
