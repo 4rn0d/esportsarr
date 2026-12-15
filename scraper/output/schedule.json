@@ -1,19 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:17:00.597252+00:00",
-  "matches": [
-    {
-      "league": "Worlds",
-      "game": "lol",
-      "start": "2026-11-14T19:00:00+00:00",
-      "state": "completed",
-      "title": "Worlds",
-      "stream_platform": "twitch",
-      "stream_channel": "riotgames",
-      "description": "Gen.G Esports vs BILIBILI GAMING \u00b7 Finals \u00b7 Bo5",
-      "best_of": 5,
-      "match_id": "115660540726095133"
-    }
-  ],
+  "generated_at": "2026-12-15T13:23:01.095968+00:00",
+  "matches": [],
   "supplemental": {
     "plat_chat_schedule": null,
     "replay_candidates": {
