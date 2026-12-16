@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="esportsarr" />
+<tv generator-info-name="esportsarr">
+  <channel id="twitch.valorant_americas">
+    <display-name>VCT Americas</display-name>
+  </channel>
+  <channel id="twitch.valorant_emea">
+    <display-name>VCT EMEA</display-name>
+  </channel>
+  <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270114230000 +0000" stop="20270115020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270114160000 +0000" stop="20270114190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270114190000 +0000" stop="20270114220000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+</tv>
