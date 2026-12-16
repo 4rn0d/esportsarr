@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-16T06:42:11.423049+00:00",
+  "generated_at": "2026-12-16T17:35:55.749107+00:00",
   "matches": [
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-15T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Team Vitality vs GIANTX \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217492"
+    },
     {
       "league": "VCT Americas",
       "game": "valorant",
@@ -48,6 +60,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508769"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-15T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508773"
     }
   ],
   "supplemental": {
@@ -138,6 +162,11 @@
           "id": "ckS7WEgmxHM",
           "title": "The 2026 Kia Summer MVP Revealed! | The Dive Driven by Kia",
           "duration_seconds": 4777
+        },
+        {
+          "id": "D-0HVmLCKOQ",
+          "title": "THE MOMENT Part 1 | Worlds 2026 Documentary",
+          "duration_seconds": 3326
         },
         {
           "id": "Pbt-KOEwf0w",
