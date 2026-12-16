@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:35:55.749107+00:00",
+  "generated_at": "2026-12-16T23:34:02.179739+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -12,6 +12,18 @@
       "description": "Team Vitality vs GIANTX \u00b7 Week 1 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217492"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-15T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Movistar KOI vs Karmine Corp \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217580"
     },
     {
       "league": "VCT Americas",
@@ -36,6 +48,30 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285999070577835"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-15T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577839"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-15T23:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577843"
     },
     {
       "league": "VCT EMEA",
@@ -72,6 +108,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508773"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-15T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508777"
     }
   ],
   "supplemental": {

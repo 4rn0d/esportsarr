@@ -14,12 +14,27 @@
     <desc lang="en">Team Vitality vs GIANTX · Week 1 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270115181500 +0000" stop="20270115201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Movistar KOI vs Karmine Corp · Week 1 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270114230000 +0000" stop="20270115020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270115200000 +0000" stop="20270115230000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270115230000 +0000" stop="20270116020000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
@@ -35,6 +50,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270115160000 +0000" stop="20270115190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270115190000 +0000" stop="20270115220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
