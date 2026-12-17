@@ -24,6 +24,11 @@
     <desc lang="en">Shifters vs Natus Vincere · Week 1 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270116181500 +0000" stop="20270116201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">G2 Esports vs Team Heretics · Week 1 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
@@ -40,6 +45,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270115230000 +0000" stop="20270116020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270116200000 +0000" stop="20270116230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
@@ -65,6 +75,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270116160000 +0000" stop="20270116190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270116190000 +0000" stop="20270116220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>

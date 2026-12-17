@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:55:43.575446+00:00",
+  "generated_at": "2026-12-17T20:52:12.931574+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -36,6 +36,18 @@
       "description": "Shifters vs Natus Vincere \u00b7 Week 1 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217460"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-16T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "G2 Esports vs Team Heretics \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217452"
     },
     {
       "league": "VCT Americas",
@@ -84,6 +96,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285999070577843"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-16T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577847"
     },
     {
       "league": "VCT EMEA",
@@ -144,6 +168,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508781"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-16T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508785"
     }
   ],
   "supplemental": {
