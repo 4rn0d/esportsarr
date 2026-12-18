@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:46:47.496851+00:00",
+  "generated_at": "2026-12-18T20:53:40.531665+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -60,6 +60,18 @@
       "description": "GIANTX vs SK Gaming \u00b7 Week 1 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217540"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-17T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Karmine Corp vs Fnatic \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217588"
     },
     {
       "league": "VCT Americas",
@@ -132,6 +144,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285999070577851"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-17T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577855"
     },
     {
       "league": "VCT EMEA",
@@ -216,6 +240,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508789"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-17T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508793"
     }
   ],
   "supplemental": {
@@ -400,6 +436,11 @@
       ],
       "valorant": [
         {
+          "id": "wr7D2oMGG_I",
+          "title": "ELV v LEON - 2027 VCT Americas Kickoff Qualifiers - Last Chance Qualifier",
+          "duration_seconds": 5853
+        },
+        {
           "id": "K_A6gFuJ4Pk",
           "title": "YFP vs LEON - 2027 VCT Americas Kickoff Qualifiers - Last Chance Qualifier",
           "duration_seconds": 7897
@@ -493,11 +534,6 @@
           "id": "JIEbyRUErEs",
           "title": "FLY vs MIBR -\u00a0 Verizon Game Changers Americas Last Chance Qualifier Final",
           "duration_seconds": 13158
-        },
-        {
-          "id": "rym_wLGSbBc",
-          "title": "AKV vs MIBR -\u00a0 Verizon Game Changers Americas Last Chance Qualifier - Day 01",
-          "duration_seconds": 5126
         },
         {
           "id": "3vQuOg1QU5c",

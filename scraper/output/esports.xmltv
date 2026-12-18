@@ -34,6 +34,11 @@
     <desc lang="en">GIANTX vs SK Gaming · Week 1 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270117181500 +0000" stop="20270117201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Karmine Corp vs Fnatic · Week 1 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
@@ -60,6 +65,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270116230000 +0000" stop="20270117020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270117200000 +0000" stop="20270117230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
@@ -95,6 +105,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270117160000 +0000" stop="20270117190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270117190000 +0000" stop="20270117220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
