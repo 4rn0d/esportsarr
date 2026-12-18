@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:14:56.963051+00:00",
+  "generated_at": "2026-12-18T16:46:47.496851+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -48,6 +48,18 @@
       "description": "G2 Esports vs Team Heretics \u00b7 Week 1 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217452"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-17T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "GIANTX vs SK Gaming \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217540"
     },
     {
       "league": "VCT Americas",
@@ -192,6 +204,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508785"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-17T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508789"
     }
   ],
   "supplemental": {
