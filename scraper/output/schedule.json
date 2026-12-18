@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:00:21.674801+00:00",
+  "generated_at": "2026-12-18T05:11:18.889939+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -376,6 +376,11 @@
       ],
       "valorant": [
         {
+          "id": "K_A6gFuJ4Pk",
+          "title": "YFP vs LEON - 2027 VCT Americas Kickoff Qualifiers - Last Chance Qualifier",
+          "duration_seconds": 7897
+        },
+        {
           "id": "fsMH2-uTo0o",
           "title": "YFP vs ELV - 2027 VCT Americas Kickoff Qualifiers - Last Chance Qualifier Day 1",
           "duration_seconds": 9060
@@ -469,11 +474,6 @@
           "id": "rym_wLGSbBc",
           "title": "AKV vs MIBR -\u00a0 Verizon Game Changers Americas Last Chance Qualifier - Day 01",
           "duration_seconds": 5126
-        },
-        {
-          "id": "mk6rOw1muHM",
-          "title": "MIBR vs FLY -\u00a0 Verizon Game Changers Americas Last Chance Qualifier - Day 01",
-          "duration_seconds": 4863
         },
         {
           "id": "3vQuOg1QU5c",
