@@ -39,6 +39,16 @@
     <desc lang="en">Karmine Corp vs Fnatic · Week 1 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270118160000 +0000" stop="20270118180000 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Team Heretics vs Shifters · Week 1 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270118181500 +0000" stop="20270118201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Fnatic vs Movistar KOI · Week 1 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>

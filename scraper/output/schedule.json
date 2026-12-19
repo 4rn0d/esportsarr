@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:28:11.472087+00:00",
+  "generated_at": "2026-12-19T19:13:39.504479+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -72,6 +72,30 @@
       "description": "Karmine Corp vs Fnatic \u00b7 Week 1 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217588"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-18T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Team Heretics vs Shifters \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217428"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-18T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Fnatic vs Movistar KOI \u00b7 Week 1 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217576"
     },
     {
       "league": "VCT Americas",
