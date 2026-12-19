@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:00:06.740517+00:00",
+  "generated_at": "2026-12-19T04:20:44.053528+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -448,6 +448,11 @@
       ],
       "valorant": [
         {
+          "id": "HELJhHQ87zM",
+          "title": "YFP vs LEON - 2027 VCT Americas Last Chance Qualifier - Grand Final",
+          "duration_seconds": 10580
+        },
+        {
           "id": "wr7D2oMGG_I",
           "title": "ELV v LEON - 2027 VCT Americas Kickoff Qualifiers - Last Chance Qualifier",
           "duration_seconds": 5853
@@ -541,11 +546,6 @@
           "id": "whu59LP-fV0",
           "title": "C9 vs FAKE - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Group Stage",
           "duration_seconds": 6090
-        },
-        {
-          "id": "JIEbyRUErEs",
-          "title": "FLY vs MIBR -\u00a0 Verizon Game Changers Americas Last Chance Qualifier Final",
-          "duration_seconds": 13158
         },
         {
           "id": "3vQuOg1QU5c",
