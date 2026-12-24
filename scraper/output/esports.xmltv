@@ -3,6 +3,9 @@
   <channel id="twitch.lec">
     <display-name>LEC</display-name>
   </channel>
+  <channel id="twitch.cblol">
+    <display-name>CBLOL</display-name>
+  </channel>
   <channel id="twitch.valorant_americas">
     <display-name>VCT Americas</display-name>
   </channel>
@@ -67,6 +70,36 @@
   <programme start="20270122181500 +0000" stop="20270122201500 +0000" channel="twitch.lec">
     <title lang="en">LEC</title>
     <desc lang="en">SK Gaming vs Karmine Corp · Week 2 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123160000 +0000" stop="20270123180000 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">GIANTX vs G2 Esports · Week 2 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123181500 +0000" stop="20270123201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Team Heretics vs Movistar KOI · Week 2 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123160000 +0000" stop="20270123170000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">LOS vs FURIA · Week 1 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123170000 +0000" stop="20270123180000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">KaBuM! Eports vs paiN Gaming · Week 1 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123180000 +0000" stop="20270123190000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">Fluxo W7M vs Keyd Stars · Week 1 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123190000 +0000" stop="20270123200000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">LOUD vs paiN Gaming · Week 1 · Bo1</desc>
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
@@ -185,6 +218,16 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270122190000 +0000" stop="20270122220000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123160000 +0000" stop="20270123190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123190000 +0000" stop="20270123220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>

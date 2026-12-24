@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:43:44.435464+00:00",
+  "generated_at": "2026-12-24T19:40:49.713221+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -144,6 +144,78 @@
       "description": "SK Gaming vs Karmine Corp \u00b7 Week 2 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217568"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-23T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "GIANTX vs G2 Esports \u00b7 Week 2 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217556"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-23T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Team Heretics vs Movistar KOI \u00b7 Week 2 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217440"
+    },
+    {
+      "league": "CBLOL",
+      "game": "lol",
+      "start": "2027-01-23T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "CBLOL",
+      "stream_platform": "twitch",
+      "stream_channel": "cblol",
+      "description": "LOS vs FURIA \u00b7 Week 1 \u00b7 Bo1",
+      "best_of": 1,
+      "match_id": "117710319785951532"
+    },
+    {
+      "league": "CBLOL",
+      "game": "lol",
+      "start": "2027-01-23T17:00:00+00:00",
+      "state": "unstarted",
+      "title": "CBLOL",
+      "stream_platform": "twitch",
+      "stream_channel": "cblol",
+      "description": "KaBuM! Eports vs paiN Gaming \u00b7 Week 1 \u00b7 Bo1",
+      "best_of": 1,
+      "match_id": "117710319785951566"
+    },
+    {
+      "league": "CBLOL",
+      "game": "lol",
+      "start": "2027-01-23T18:00:00+00:00",
+      "state": "unstarted",
+      "title": "CBLOL",
+      "stream_platform": "twitch",
+      "stream_channel": "cblol",
+      "description": "Fluxo W7M vs Keyd Stars \u00b7 Week 1 \u00b7 Bo1",
+      "best_of": 1,
+      "match_id": "117710319785951528"
+    },
+    {
+      "league": "CBLOL",
+      "game": "lol",
+      "start": "2027-01-23T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "CBLOL",
+      "stream_platform": "twitch",
+      "stream_channel": "cblol",
+      "description": "LOUD vs paiN Gaming \u00b7 Week 1 \u00b7 Bo1",
+      "best_of": 1,
+      "match_id": "117710319785951554"
     },
     {
       "league": "VCT Americas",
@@ -432,6 +504,30 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508817"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-23T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508797"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-23T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508801"
     }
   ],
   "supplemental": {
