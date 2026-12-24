@@ -102,6 +102,11 @@
     <desc lang="en">LOUD vs paiN Gaming · Week 1 · Bo1</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270123200000 +0000" stop="20270123210000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">RED Kalunga vs Keyd Stars · Week 1 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
@@ -158,6 +163,16 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270122230000 +0000" stop="20270123020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123200000 +0000" stop="20270123230000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270123230000 +0000" stop="20270124020000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>

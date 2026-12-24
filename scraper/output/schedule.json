@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:40:49.713221+00:00",
+  "generated_at": "2026-12-24T23:46:17.024661+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -218,6 +218,18 @@
       "match_id": "117710319785951554"
     },
     {
+      "league": "CBLOL",
+      "game": "lol",
+      "start": "2027-01-23T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "CBLOL",
+      "stream_platform": "twitch",
+      "stream_channel": "cblol",
+      "description": "RED Kalunga vs Keyd Stars \u00b7 Week 1 \u00b7 Bo1",
+      "best_of": 1,
+      "match_id": "117710319785951568"
+    },
+    {
       "league": "VCT Americas",
       "game": "valorant",
       "start": "2027-01-14T20:00:00+00:00",
@@ -360,6 +372,30 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285999070708955"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-23T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577863"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-23T23:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070577867"
     },
     {
       "league": "VCT EMEA",
