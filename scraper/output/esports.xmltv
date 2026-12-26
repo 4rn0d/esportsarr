@@ -97,6 +97,16 @@
     <desc lang="en">Movistar KOI vs Team Vitality · Week 2 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270125160000 +0000" stop="20270125180000 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">G2 Esports vs Shifters · Week 2 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270125181500 +0000" stop="20270125201500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Karmine Corp vs Team Heretics · Week 2 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270123160000 +0000" stop="20270123170000 +0000" channel="twitch.cblol">
     <title lang="en">CBLOL</title>
     <desc lang="en">LOS vs FURIA · Week 1 · Bo1</desc>
