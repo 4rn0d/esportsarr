@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:40:15.836367+00:00",
+  "generated_at": "2026-12-29T22:25:12.894693+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -240,6 +240,18 @@
       "description": "Team Vitality vs G2 Esports \u00b7 Week 3 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217512"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-28T18:15:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Fnatic vs Team Heretics \u00b7 Week 3 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217444"
     },
     {
       "league": "CBLOL",
@@ -554,6 +566,18 @@
       "match_id": "117285999070708969"
     },
     {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-28T20:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070708973"
+    },
+    {
       "league": "VCT EMEA",
       "game": "valorant",
       "start": "2027-01-14T16:00:00+00:00",
@@ -756,6 +780,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508835"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-28T19:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508839"
     }
   ],
   "supplemental": {
