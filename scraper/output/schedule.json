@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:16:14.432590+00:00",
+  "generated_at": "2026-12-29T16:40:15.836367+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -228,6 +228,18 @@
       "description": "Karmine Corp vs Team Heretics \u00b7 Week 2 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217448"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-28T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "Team Vitality vs G2 Esports \u00b7 Week 3 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217512"
     },
     {
       "league": "CBLOL",
@@ -732,6 +744,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285969983508831"
+    },
+    {
+      "league": "VCT EMEA",
+      "game": "valorant",
+      "start": "2027-01-28T16:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT EMEA",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_emea",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285969983508835"
     }
   ],
   "supplemental": {
@@ -824,6 +848,11 @@
           "duration_seconds": 4777
         },
         {
+          "id": "-lDPqIN1Gik",
+          "title": "EP.99 POG STATE AWARDS 2026 | THE POG STATE",
+          "duration_seconds": 3679
+        },
+        {
           "id": "BtGDlJtySsU",
           "title": "THE MOMENT Part 2 | Worlds 2026 Documentary",
           "duration_seconds": 3721
@@ -877,11 +906,6 @@
           "id": "W6NTohUwwYM",
           "title": "HLE vs T1 | Lower Finals Game 3 | 2026 Wooribank LCK Playoffs",
           "duration_seconds": 2475
-        },
-        {
-          "id": "5vYdd6cj8hE",
-          "title": "HLE vs T1 | Lower Finals Game 2 | 2026 Wooribank LCK Playoffs",
-          "duration_seconds": 2329
         },
         {
           "id": "-miiCRLkQM8",
