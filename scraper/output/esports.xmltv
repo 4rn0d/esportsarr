@@ -117,6 +117,11 @@
     <desc lang="en">Fnatic vs Team Heretics · Week 3 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270129160000 +0000" stop="20270129180000 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Shifters vs Team Vitality · Week 3 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270123160000 +0000" stop="20270123170000 +0000" channel="twitch.cblol">
     <title lang="en">CBLOL</title>
     <desc lang="en">LOS vs FURIA · Week 1 · Bo1</desc>
@@ -343,6 +348,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270128190000 +0000" stop="20270128220000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270129160000 +0000" stop="20270129190000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
