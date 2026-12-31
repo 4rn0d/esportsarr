@@ -202,6 +202,16 @@
     <desc lang="en">KaBuM! Eports vs LOUD · Week 2 · Bo1</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270130190000 +0000" stop="20270130200000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">LOS vs RED Kalunga · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270130200000 +0000" stop="20270130210000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">FURIA vs Fluxo W7M · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
@@ -298,6 +308,16 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270129230000 +0000" stop="20270130020000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270130200000 +0000" stop="20270130230000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270130230000 +0000" stop="20270131020000 +0000" channel="twitch.valorant_americas">
     <title lang="en">VCT Americas</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
@@ -403,6 +423,11 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270130160000 +0000" stop="20270130190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270130190000 +0000" stop="20270130220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
