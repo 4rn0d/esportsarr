@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:00:10.395142+00:00",
+  "generated_at": "2027-01-01T13:27:36.197318+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -300,6 +300,18 @@
       "description": "Natus Vincere vs Karmine Corp \u00b7 Week 3 \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117682466380217480"
+    },
+    {
+      "league": "LEC",
+      "game": "lol",
+      "start": "2027-01-31T13:00:00+00:00",
+      "state": "unstarted",
+      "title": "LEC",
+      "stream_platform": "twitch",
+      "stream_channel": "lec",
+      "description": "GIANTX vs Shifters \u00b7 Week 3 \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117682466380217516"
     },
     {
       "league": "CBLOL",
