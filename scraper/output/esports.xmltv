@@ -142,6 +142,16 @@
     <desc lang="en">GIANTX vs Shifters · Week 3 · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270131151500 +0000" stop="20270131171500 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">Movistar KOI vs Natus Vincere · Week 3 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131173000 +0000" stop="20270131193000 +0000" channel="twitch.lec">
+    <title lang="en">LEC</title>
+    <desc lang="en">G2 Esports vs Fnatic · Week 3 · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270123160000 +0000" stop="20270123170000 +0000" channel="twitch.cblol">
     <title lang="en">CBLOL</title>
     <desc lang="en">LOS vs FURIA · Week 1 · Bo1</desc>
@@ -215,6 +225,31 @@
   <programme start="20270130200000 +0000" stop="20270130210000 +0000" channel="twitch.cblol">
     <title lang="en">CBLOL</title>
     <desc lang="en">FURIA vs Fluxo W7M · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131160000 +0000" stop="20270131170000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">RED Kalunga vs KaBuM! Eports · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131170000 +0000" stop="20270131180000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">Keyd Stars vs FURIA · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131180000 +0000" stop="20270131190000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">KaBuM! Eports vs LOS · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131190000 +0000" stop="20270131200000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">LOUD vs Fluxo W7M · Week 2 · Bo1</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131200000 +0000" stop="20270131210000 +0000" channel="twitch.cblol">
+    <title lang="en">CBLOL</title>
+    <desc lang="en">LOS vs paiN Gaming · Week 2 · Bo1</desc>
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270114200000 +0000" stop="20270114230000 +0000" channel="twitch.valorant_americas">
@@ -327,6 +362,11 @@
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
   </programme>
+  <programme start="20270131200000 +0000" stop="20270131230000 +0000" channel="twitch.valorant_americas">
+    <title lang="en">VCT Americas</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
   <programme start="20270114160000 +0000" stop="20270114190000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
@@ -433,6 +473,16 @@
     <category lang="en">Esports</category>
   </programme>
   <programme start="20270130190000 +0000" stop="20270130220000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131160000 +0000" stop="20270131190000 +0000" channel="twitch.valorant_emea">
+    <title lang="en">VCT EMEA</title>
+    <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
+    <category lang="en">Esports</category>
+  </programme>
+  <programme start="20270131190000 +0000" stop="20270131220000 +0000" channel="twitch.valorant_emea">
     <title lang="en">VCT EMEA</title>
     <desc lang="en">TBD vs TBD · Knockouts · Bo3</desc>
     <category lang="en">Esports</category>
