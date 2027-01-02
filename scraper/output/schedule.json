@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:57:44.422907+00:00",
+  "generated_at": "2027-01-02T01:48:16.793063+00:00",
   "matches": [
     {
       "league": "LEC",
@@ -852,6 +852,18 @@
       "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
       "best_of": 3,
       "match_id": "117285999070905609"
+    },
+    {
+      "league": "VCT Americas",
+      "game": "valorant",
+      "start": "2027-01-31T23:00:00+00:00",
+      "state": "unstarted",
+      "title": "VCT Americas",
+      "stream_platform": "twitch",
+      "stream_channel": "valorant_americas",
+      "description": "TBD vs TBD \u00b7 Knockouts \u00b7 Bo3",
+      "best_of": 3,
+      "match_id": "117285999070905613"
     },
     {
       "league": "VCT EMEA",
